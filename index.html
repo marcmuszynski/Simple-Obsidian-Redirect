@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Opening in Obsidian...</title>
+    <style>
+        .content {
+            margin: 2em;
+        }
+    </style>
+</head>
+<body>
+    <div class="content">
+        Redirecting to Obsidian...
+    </div>
+<script>
+    const params = new URLSearchParams(window.location.search);
+
+    const vault = params.get('vault') || 'Test';
+
+// console.log(vault);
+
+    const file = params.get('file') || 'File';
+
+// console.log(file);
+
+    const obsidianurl = encodeURI(`obsidian://open?vault=${params.get('vault')}&file=${params.get('file')}`);
+
+// console.log(obsidianurl);
+
+    window.location.href = obsidianurl;
+</script>
+</body>
+</html>
