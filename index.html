@@ -17,14 +17,6 @@
 <script>
     const params = new URLSearchParams(window.location.search);
 
-    const vault = params.get('vault') || 'Knowledge';
-
-// console.log(vault);
-
-    const file = params.get('file') || '';
-
-// console.log(file);
-
     const obsidianurl = encodeURI(`obsidian://open?vault=${params.get('vault')}&file=${params.get('file')}`);
 
 // console.log(obsidianurl);
